@@ -1,0 +1,6 @@
+name,start,end,discount,deadline_honoured
+Spring sale,2026-02-16,2026-02-22,35%,yes
+Partner week,2026-05-11,2026-05-17,25%,yes
+Flash weekend,2026-07-11,2026-07-12,15%,yes
+Birthday sale,2026-09-07,2026-09-11,30%,no
+Final hours,2026-09-14,2026-09-17,45%,yes

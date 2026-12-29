@@ -1,0 +1,1641 @@
+user_id,segment,paid,revenue,activity,retained
+u0001,market researcher,no,0.00,4,no
+u0002,teacher,no,0.00,6,yes
+u0003,teacher,no,0.00,2,no
+u0004,hobby crafter,no,0.00,6,no
+u0005,student,no,0.00,7,yes
+u0006,hobby crafter,no,0.00,2,no
+u0007,event planner,no,0.00,2,no
+u0008,teacher,no,0.00,4,no
+u0009,event planner,no,0.00,7,no
+u0010,teacher,no,0.00,9,yes
+u0011,hobby crafter,no,0.00,2,yes
+u0012,hobby crafter,no,0.00,6,no
+u0013,event planner,no,0.00,1,no
+u0014,event planner,no,0.00,4,no
+u0015,hobby crafter,no,0.00,4,no
+u0016,hobby crafter,no,0.00,7,no
+u0017,market researcher,no,0.00,7,yes
+u0018,hobby crafter,yes,7.42,21,yes
+u0019,hobby crafter,no,0.00,6,no
+u0020,event planner,no,0.00,3,yes
+u0021,teacher,no,0.00,3,no
+u0022,teacher,no,0.00,15,no
+u0023,hobby crafter,no,0.00,3,no
+u0024,hobby crafter,no,0.00,1,no
+u0025,,no,0.00,5,no
+u0026,hobby crafter,no,0.00,1,no
+u0027,student,no,0.00,4,no
+u0028,hobby crafter,no,0.00,3,no
+u0029,,no,0.00,6,yes
+u0030,hobby crafter,no,0.00,2,no
+u0031,event planner,no,0.00,1,no
+u0032,small food producer,no,0.00,8,yes
+u0033,small food producer,no,0.00,5,yes
+u0034,event planner,no,0.00,5,yes
+u0035,small food producer,no,0.00,3,yes
+u0036,event planner,no,0.00,1,no
+u0037,,no,0.00,3,yes
+u0038,event planner,no,0.00,1,yes
+u0039,hobby crafter,no,0.00,2,no
+u0040,hobby crafter,no,0.00,2,no
+u0041,teacher,no,0.00,9,no
+u0042,small food producer,no,0.00,5,no
+u0043,,no,0.00,2,no
+u0044,hobby crafter,no,0.00,4,no
+u0045,hobby crafter,no,0.00,1,yes
+u0046,hobby crafter,no,0.00,3,no
+u0047,small food producer,yes,62.81,14,yes
+u0048,hobby crafter,no,0.00,17,no
+u0049,,no,0.00,19,no
+u0050,market researcher,no,0.00,6,no
+u0051,teacher,no,0.00,4,yes
+u0052,teacher,no,0.00,3,no
+u0053,small food producer,no,0.00,2,yes
+u0054,teacher,no,0.00,9,no
+u0055,hobby crafter,no,0.00,3,no
+u0056,event planner,no,0.00,5,no
+u0057,teacher,no,0.00,4,yes
+u0058,hobby crafter,no,0.00,8,yes
+u0059,hobby crafter,no,0.00,2,no
+u0060,event planner,no,0.00,25,no
+u0061,hobby crafter,no,0.00,12,no
+u0062,teacher,no,0.00,13,no
+u0063,hobby crafter,no,0.00,12,no
+u0064,student,no,0.00,3,no
+u0065,,no,0.00,2,no
+u0066,teacher,no,0.00,4,no
+u0067,teacher,no,0.00,6,no
+u0068,hobby crafter,no,0.00,4,yes
+u0069,teacher,no,0.00,2,no
+u0070,hobby crafter,no,0.00,2,no
+u0071,student,no,0.00,3,no
+u0072,hobby crafter,no,0.00,5,no
+u0073,event planner,no,0.00,10,no
+u0074,hobby crafter,no,0.00,16,yes
+u0075,event planner,no,0.00,2,no
+u0076,teacher,no,0.00,5,no
+u0077,event planner,no,0.00,1,no
+u0078,small food producer,no,0.00,4,no
+u0079,student,no,0.00,4,no
+u0080,event planner,no,0.00,9,yes
+u0081,small food producer,yes,69.23,20,yes
+u0082,small food producer,yes,99.58,15,yes
+u0083,small food producer,yes,28.83,8,yes
+u0084,market researcher,no,0.00,2,yes
+u0085,event planner,no,0.00,13,no
+u0086,event planner,no,0.00,3,no
+u0087,hobby crafter,no,0.00,3,yes
+u0088,hobby crafter,no,0.00,4,no
+u0089,hobby crafter,no,0.00,7,yes
+u0090,hobby crafter,no,0.00,9,yes
+u0091,event planner,no,0.00,2,no
+u0092,student,no,0.00,3,no
+u0093,hobby crafter,no,0.00,3,no
+u0094,hobby crafter,no,0.00,4,no
+u0095,hobby crafter,no,0.00,6,yes
+u0096,event planner,no,0.00,15,no
+u0097,small food producer,no,0.00,7,no
+u0098,hobby crafter,no,0.00,1,no
+u0099,small food producer,no,0.00,2,no
+u0100,hobby crafter,no,0.00,3,yes
+u0101,small food producer,no,0.00,1,yes
+u0102,,no,0.00,6,no
+u0103,event planner,no,0.00,18,yes
+u0104,hobby crafter,no,0.00,9,no
+u0105,hobby crafter,no,0.00,4,yes
+u0106,hobby crafter,no,0.00,5,no
+u0107,teacher,no,0.00,3,no
+u0108,teacher,no,0.00,6,yes
+u0109,small food producer,yes,76.48,23,yes
+u0110,hobby crafter,no,0.00,1,yes
+u0111,small food producer,yes,31.56,18,yes
+u0112,event planner,no,0.00,4,no
+u0113,hobby crafter,no,0.00,5,no
+u0114,small food producer,no,0.00,9,no
+u0115,student,no,0.00,3,no
+u0116,teacher,no,0.00,6,no
+u0117,event planner,no,0.00,2,no
+u0118,hobby crafter,no,0.00,4,no
+u0119,small food producer,no,0.00,2,yes
+u0120,teacher,no,0.00,1,yes
+u0121,teacher,no,0.00,2,yes
+u0122,event planner,yes,21.90,2,no
+u0123,hobby crafter,no,0.00,3,yes
+u0124,teacher,no,0.00,9,no
+u0125,hobby crafter,no,0.00,5,no
+u0126,teacher,no,0.00,8,no
+u0127,hobby crafter,no,0.00,12,no
+u0128,hobby crafter,no,0.00,5,yes
+u0129,teacher,no,0.00,4,no
+u0130,hobby crafter,no,0.00,5,no
+u0131,hobby crafter,no,0.00,3,no
+u0132,hobby crafter,no,0.00,9,no
+u0133,teacher,no,0.00,3,no
+u0134,event planner,no,0.00,17,yes
+u0135,event planner,no,0.00,2,no
+u0136,small food producer,yes,38.04,15,yes
+u0137,hobby crafter,no,0.00,3,no
+u0138,small food producer,no,0.00,4,yes
+u0139,hobby crafter,no,0.00,7,no
+u0140,teacher,no,0.00,4,yes
+u0141,,no,0.00,4,no
+u0142,hobby crafter,no,0.00,6,no
+u0143,hobby crafter,no,0.00,2,no
+u0144,event planner,no,0.00,12,no
+u0145,teacher,no,0.00,3,yes
+u0146,,no,0.00,18,no
+u0147,hobby crafter,no,0.00,2,no
+u0148,teacher,no,0.00,5,no
+u0149,hobby crafter,no,0.00,8,no
+u0150,hobby crafter,no,0.00,4,no
+u0151,,no,0.00,10,no
+u0152,teacher,no,0.00,1,no
+u0153,event planner,no,0.00,9,no
+u0154,teacher,no,0.00,8,no
+u0155,hobby crafter,no,0.00,2,no
+u0156,event planner,no,0.00,1,no
+u0157,small food producer,yes,57.74,6,yes
+u0158,,no,0.00,10,no
+u0159,student,no,0.00,1,no
+u0160,teacher,no,0.00,2,no
+u0161,small food producer,yes,9.82,25,yes
+u0162,event planner,no,0.00,5,no
+u0163,small food producer,no,0.00,5,yes
+u0164,hobby crafter,no,0.00,2,yes
+u0165,small food producer,no,0.00,2,yes
+u0166,teacher,no,0.00,2,yes
+u0167,,no,0.00,3,yes
+u0168,hobby crafter,no,0.00,7,no
+u0169,event planner,no,0.00,1,yes
+u0170,hobby crafter,no,0.00,1,yes
+u0171,small food producer,no,0.00,13,yes
+u0172,teacher,no,0.00,4,yes
+u0173,,no,0.00,3,no
+u0174,teacher,no,0.00,6,yes
+u0175,teacher,no,0.00,9,yes
+u0176,hobby crafter,no,0.00,1,no
+u0177,teacher,no,0.00,2,yes
+u0178,,no,0.00,9,no
+u0179,teacher,yes,7.82,13,no
+u0180,hobby crafter,no,0.00,6,no
+u0181,event planner,yes,31.70,5,yes
+u0182,hobby crafter,no,0.00,2,no
+u0183,hobby crafter,no,0.00,3,yes
+u0184,hobby crafter,no,0.00,4,yes
+u0185,,no,0.00,21,no
+u0186,hobby crafter,no,0.00,3,yes
+u0187,hobby crafter,no,0.00,2,no
+u0188,teacher,no,0.00,3,yes
+u0189,small food producer,yes,35.07,6,yes
+u0190,small food producer,no,0.00,2,no
+u0191,event planner,no,0.00,6,no
+u0192,hobby crafter,no,0.00,2,no
+u0193,hobby crafter,no,0.00,9,yes
+u0194,teacher,yes,22.52,8,no
+u0195,small food producer,no,0.00,2,no
+u0196,,no,0.00,5,no
+u0197,small food producer,yes,37.92,5,yes
+u0198,hobby crafter,no,0.00,4,no
+u0199,small food producer,no,0.00,3,yes
+u0200,teacher,no,0.00,31,yes
+u0201,hobby crafter,no,0.00,1,no
+u0202,small food producer,no,0.00,3,no
+u0203,hobby crafter,no,0.00,21,no
+u0204,small food producer,no,0.00,4,yes
+u0205,student,no,0.00,2,yes
+u0206,,no,0.00,5,no
+u0207,event planner,no,0.00,6,no
+u0208,event planner,no,0.00,5,no
+u0209,hobby crafter,no,0.00,7,no
+u0210,hobby crafter,no,0.00,3,no
+u0211,hobby crafter,no,0.00,3,yes
+u0212,teacher,no,0.00,3,no
+u0213,hobby crafter,no,0.00,2,no
+u0214,student,no,0.00,6,yes
+u0215,hobby crafter,no,0.00,5,yes
+u0216,teacher,no,0.00,2,no
+u0217,hobby crafter,no,0.00,5,no
+u0218,,no,0.00,6,yes
+u0219,small food producer,no,0.00,0,yes
+u0220,hobby crafter,no,0.00,5,no
+u0221,teacher,no,0.00,2,no
+u0222,hobby crafter,no,0.00,2,no
+u0223,hobby crafter,no,0.00,7,no
+u0224,hobby crafter,no,0.00,9,no
+u0225,hobby crafter,yes,4.03,9,yes
+u0226,hobby crafter,no,0.00,2,no
+u0227,small food producer,yes,100.17,3,yes
+u0228,small food producer,yes,21.18,17,yes
+u0229,teacher,no,0.00,2,no
+u0230,event planner,no,0.00,3,no
+u0231,small food producer,no,0.00,3,yes
+u0232,teacher,no,0.00,6,no
+u0233,hobby crafter,no,0.00,10,no
+u0234,hobby crafter,yes,8.58,20,no
+u0235,event planner,no,0.00,1,yes
+u0236,hobby crafter,no,0.00,1,no
+u0237,teacher,no,0.00,2,no
+u0238,hobby crafter,no,0.00,6,no
+u0239,teacher,no,0.00,1,no
+u0240,teacher,no,0.00,1,no
+u0241,hobby crafter,no,0.00,12,yes
+u0242,hobby crafter,no,0.00,4,no
+u0243,hobby crafter,no,0.00,7,yes
+u0244,student,no,0.00,5,no
+u0245,small food producer,yes,50.86,12,yes
+u0246,hobby crafter,no,0.00,17,no
+u0247,teacher,no,0.00,12,no
+u0248,teacher,no,0.00,3,no
+u0249,event planner,no,0.00,6,no
+u0250,hobby crafter,no,0.00,1,yes
+u0251,small food producer,no,0.00,1,no
+u0252,teacher,no,0.00,6,no
+u0253,teacher,no,0.00,6,yes
+u0254,hobby crafter,no,0.00,12,no
+u0255,hobby crafter,no,0.00,2,no
+u0256,hobby crafter,no,0.00,2,no
+u0257,hobby crafter,no,0.00,8,no
+u0258,teacher,no,0.00,2,no
+u0259,hobby crafter,no,0.00,5,yes
+u0260,hobby crafter,no,0.00,13,yes
+u0261,hobby crafter,yes,9.07,10,no
+u0262,hobby crafter,no,0.00,1,no
+u0263,teacher,no,0.00,3,no
+u0264,teacher,no,0.00,2,no
+u0265,student,no,0.00,9,no
+u0266,teacher,no,0.00,2,no
+u0267,event planner,yes,940.00,61,yes
+u0268,hobby crafter,no,0.00,4,yes
+u0269,hobby crafter,no,0.00,1,no
+u0270,hobby crafter,no,0.00,5,yes
+u0271,teacher,no,0.00,8,yes
+u0272,small food producer,no,0.00,1,yes
+u0273,hobby crafter,no,0.00,2,yes
+u0274,event planner,no,0.00,5,no
+u0275,teacher,no,0.00,3,no
+u0276,teacher,no,0.00,10,yes
+u0277,hobby crafter,no,0.00,19,yes
+u0278,teacher,no,0.00,4,no
+u0279,hobby crafter,no,0.00,5,no
+u0280,event planner,no,0.00,7,yes
+u0281,event planner,yes,10.11,6,yes
+u0282,teacher,no,0.00,4,no
+u0283,teacher,no,0.00,2,yes
+u0284,student,no,0.00,3,no
+u0285,small food producer,no,0.00,6,no
+u0286,student,no,0.00,4,no
+u0287,event planner,no,0.00,5,no
+u0288,,no,0.00,2,yes
+u0289,student,no,0.00,7,yes
+u0290,small food producer,no,0.00,3,no
+u0291,hobby crafter,no,0.00,1,yes
+u0292,,no,0.00,8,no
+u0293,hobby crafter,no,0.00,3,no
+u0294,hobby crafter,no,0.00,13,no
+u0295,hobby crafter,no,0.00,3,no
+u0296,hobby crafter,no,0.00,2,no
+u0297,hobby crafter,no,0.00,13,yes
+u0298,hobby crafter,no,0.00,4,yes
+u0299,,no,0.00,2,no
+u0300,teacher,no,0.00,4,no
+u0301,event planner,no,0.00,8,no
+u0302,event planner,no,0.00,7,yes
+u0303,hobby crafter,no,0.00,1,no
+u0304,hobby crafter,no,0.00,1,yes
+u0305,hobby crafter,no,0.00,2,no
+u0306,hobby crafter,no,0.00,1,yes
+u0307,teacher,no,0.00,4,no
+u0308,hobby crafter,no,0.00,1,no
+u0309,hobby crafter,no,0.00,3,yes
+u0310,small food producer,yes,43.86,22,yes
+u0311,hobby crafter,no,0.00,2,yes
+u0312,hobby crafter,no,0.00,6,no
+u0313,hobby crafter,no,0.00,4,yes
+u0314,small food producer,no,0.00,5,yes
+u0315,student,no,0.00,10,no
+u0316,small food producer,yes,50.15,18,yes
+u0317,event planner,no,0.00,4,yes
+u0318,student,no,0.00,13,no
+u0319,hobby crafter,no,0.00,4,no
+u0320,teacher,no,0.00,4,no
+u0321,hobby crafter,no,0.00,4,no
+u0322,hobby crafter,no,0.00,2,no
+u0323,teacher,no,0.00,3,no
+u0324,teacher,no,0.00,1,no
+u0325,event planner,no,0.00,3,no
+u0326,teacher,no,0.00,6,yes
+u0327,hobby crafter,no,0.00,2,no
+u0328,student,no,0.00,28,yes
+u0329,hobby crafter,no,0.00,3,yes
+u0330,hobby crafter,yes,12.64,11,no
+u0331,market researcher,no,0.00,1,no
+u0332,hobby crafter,no,0.00,6,yes
+u0333,small food producer,yes,99.29,7,yes
+u0334,,no,0.00,4,no
+u0335,hobby crafter,no,0.00,2,no
+u0336,hobby crafter,no,0.00,4,no
+u0337,small food producer,yes,28.10,9,yes
+u0338,teacher,no,0.00,3,no
+u0339,teacher,no,0.00,9,no
+u0340,student,no,0.00,3,no
+u0341,hobby crafter,no,0.00,8,no
+u0342,teacher,no,0.00,5,yes
+u0343,market researcher,no,0.00,2,no
+u0344,event planner,no,0.00,26,yes
+u0345,event planner,no,0.00,10,no
+u0346,small food producer,yes,48.13,13,yes
+u0347,hobby crafter,no,0.00,7,yes
+u0348,hobby crafter,no,0.00,9,no
+u0349,hobby crafter,no,0.00,3,no
+u0350,teacher,no,0.00,3,no
+u0351,small food producer,no,0.00,15,yes
+u0352,teacher,no,0.00,8,no
+u0353,student,no,0.00,4,no
+u0354,event planner,no,0.00,6,no
+u0355,event planner,no,0.00,3,no
+u0356,small food producer,yes,35.74,38,yes
+u0357,event planner,no,0.00,6,no
+u0358,hobby crafter,no,0.00,6,no
+u0359,,no,0.00,6,no
+u0360,hobby crafter,no,0.00,1,yes
+u0361,hobby crafter,no,0.00,5,no
+u0362,small food producer,yes,44.42,154,yes
+u0363,small food producer,yes,45.59,9,yes
+u0364,hobby crafter,no,0.00,1,no
+u0365,small food producer,no,0.00,2,yes
+u0366,small food producer,no,0.00,6,no
+u0367,teacher,no,0.00,15,no
+u0368,teacher,no,0.00,4,no
+u0369,hobby crafter,no,0.00,2,yes
+u0370,hobby crafter,no,0.00,4,no
+u0371,small food producer,yes,30.42,15,yes
+u0372,,no,0.00,3,no
+u0373,event planner,no,0.00,4,no
+u0374,hobby crafter,no,0.00,3,no
+u0375,small food producer,yes,30.98,51,yes
+u0376,small food producer,no,0.00,8,yes
+u0377,small food producer,yes,22.99,51,no
+u0378,small food producer,no,0.00,3,no
+u0379,hobby crafter,no,0.00,3,no
+u0380,teacher,no,0.00,6,no
+u0381,hobby crafter,no,0.00,2,no
+u0382,small food producer,no,0.00,3,yes
+u0383,small food producer,no,0.00,10,no
+u0384,teacher,no,0.00,2,no
+u0385,teacher,no,0.00,4,no
+u0386,student,no,0.00,5,yes
+u0387,hobby crafter,no,0.00,3,no
+u0388,event planner,no,0.00,2,no
+u0389,student,no,0.00,4,no
+u0390,hobby crafter,no,0.00,1,no
+u0391,student,no,0.00,5,no
+u0392,hobby crafter,no,0.00,7,yes
+u0393,event planner,no,0.00,5,no
+u0394,small food producer,no,0.00,4,yes
+u0395,teacher,yes,7.11,16,no
+u0396,hobby crafter,no,0.00,4,no
+u0397,,yes,18.31,26,no
+u0398,student,no,0.00,1,yes
+u0399,hobby crafter,no,0.00,2,yes
+u0400,hobby crafter,no,0.00,3,no
+u0401,event planner,no,0.00,2,yes
+u0402,hobby crafter,no,0.00,2,no
+u0403,teacher,no,0.00,19,yes
+u0404,teacher,yes,6.17,25,yes
+u0405,teacher,yes,2.67,9,yes
+u0406,hobby crafter,no,0.00,6,no
+u0407,hobby crafter,no,0.00,7,yes
+u0408,hobby crafter,no,0.00,2,no
+u0409,event planner,yes,21.02,29,no
+u0410,hobby crafter,no,0.00,5,no
+u0411,event planner,no,0.00,4,no
+u0412,student,no,0.00,3,yes
+u0413,small food producer,yes,51.67,8,yes
+u0414,teacher,no,0.00,3,no
+u0415,small food producer,no,0.00,12,no
+u0416,hobby crafter,no,0.00,3,yes
+u0417,small food producer,no,0.00,7,yes
+u0418,small food producer,yes,36.06,29,yes
+u0419,hobby crafter,no,0.00,3,yes
+u0420,event planner,yes,20.75,11,no
+u0421,hobby crafter,no,0.00,2,no
+u0422,small food producer,yes,41.37,14,yes
+u0423,hobby crafter,yes,16.04,13,yes
+u0424,hobby crafter,no,0.00,2,no
+u0425,teacher,no,0.00,3,no
+u0426,event planner,no,0.00,3,yes
+u0427,market researcher,no,0.00,14,no
+u0428,event planner,no,0.00,10,no
+u0429,,no,0.00,5,no
+u0430,small food producer,no,0.00,52,no
+u0431,student,no,0.00,2,yes
+u0432,small food producer,no,0.00,2,no
+u0433,event planner,no,0.00,1,no
+u0434,teacher,no,0.00,1,yes
+u0435,hobby crafter,no,0.00,8,no
+u0436,hobby crafter,no,0.00,10,no
+u0437,small food producer,yes,37.15,104,yes
+u0438,small food producer,yes,41.19,24,yes
+u0439,hobby crafter,yes,7.22,17,yes
+u0440,hobby crafter,no,0.00,9,no
+u0441,small food producer,no,0.00,20,no
+u0442,,no,0.00,4,no
+u0443,small food producer,no,0.00,7,yes
+u0444,teacher,no,0.00,4,no
+u0445,teacher,no,0.00,7,no
+u0446,hobby crafter,no,0.00,4,yes
+u0447,teacher,no,0.00,5,no
+u0448,hobby crafter,no,0.00,15,no
+u0449,,no,0.00,4,yes
+u0450,small food producer,no,0.00,3,yes
+u0451,event planner,no,0.00,3,no
+u0452,hobby crafter,no,0.00,6,no
+u0453,hobby crafter,no,0.00,4,yes
+u0454,small food producer,yes,107.47,35,yes
+u0455,,no,0.00,9,no
+u0456,student,no,0.00,26,no
+u0457,student,no,0.00,4,no
+u0458,hobby crafter,no,0.00,14,no
+u0459,event planner,yes,19.43,13,no
+u0460,,no,0.00,3,yes
+u0461,teacher,no,0.00,9,no
+u0462,hobby crafter,no,0.00,10,yes
+u0463,hobby crafter,no,0.00,9,no
+u0464,hobby crafter,no,0.00,6,yes
+u0465,hobby crafter,no,0.00,26,no
+u0466,teacher,no,0.00,27,no
+u0467,hobby crafter,no,0.00,10,no
+u0468,,no,0.00,3,no
+u0469,event planner,no,0.00,2,no
+u0470,small food producer,no,0.00,8,yes
+u0471,teacher,no,0.00,3,yes
+u0472,hobby crafter,no,0.00,9,no
+u0473,hobby crafter,no,0.00,2,yes
+u0474,hobby crafter,no,0.00,2,no
+u0475,hobby crafter,no,0.00,3,no
+u0476,teacher,no,0.00,2,no
+u0477,event planner,no,0.00,3,no
+u0478,student,no,0.00,4,yes
+u0479,,no,0.00,5,no
+u0480,small food producer,yes,51.06,4,yes
+u0481,small food producer,no,0.00,4,no
+u0482,teacher,yes,14.57,2,no
+u0483,hobby crafter,no,0.00,5,no
+u0484,event planner,no,0.00,1,no
+u0485,teacher,no,0.00,1,no
+u0486,hobby crafter,no,0.00,2,yes
+u0487,event planner,no,0.00,3,no
+u0488,teacher,no,0.00,10,yes
+u0489,teacher,no,0.00,2,no
+u0490,hobby crafter,no,0.00,4,no
+u0491,hobby crafter,no,0.00,2,yes
+u0492,teacher,no,0.00,3,no
+u0493,hobby crafter,no,0.00,5,no
+u0494,,no,0.00,3,yes
+u0495,hobby crafter,no,0.00,3,yes
+u0496,hobby crafter,no,0.00,8,no
+u0497,hobby crafter,no,0.00,12,yes
+u0498,teacher,no,0.00,10,no
+u0499,student,no,0.00,6,no
+u0500,hobby crafter,no,0.00,2,yes
+u0501,event planner,no,0.00,14,no
+u0502,small food producer,yes,16.99,26,yes
+u0503,small food producer,no,0.00,7,yes
+u0504,hobby crafter,yes,3.91,7,yes
+u0505,hobby crafter,no,0.00,5,no
+u0506,teacher,no,0.00,10,no
+u0507,teacher,no,0.00,5,no
+u0508,,no,0.00,22,no
+u0509,hobby crafter,no,0.00,2,no
+u0510,hobby crafter,no,0.00,12,yes
+u0511,market researcher,no,0.00,3,yes
+u0512,small food producer,yes,57.24,40,yes
+u0513,hobby crafter,no,0.00,2,no
+u0514,hobby crafter,no,0.00,2,no
+u0515,hobby crafter,no,0.00,3,no
+u0516,event planner,no,0.00,11,no
+u0517,hobby crafter,no,0.00,3,no
+u0518,small food producer,no,0.00,1,no
+u0519,event planner,no,0.00,16,no
+u0520,small food producer,yes,26.81,15,yes
+u0521,event planner,yes,20.98,16,yes
+u0522,teacher,no,0.00,3,no
+u0523,teacher,no,0.00,6,no
+u0524,,no,0.00,5,yes
+u0525,hobby crafter,no,0.00,1,yes
+u0526,hobby crafter,no,0.00,6,no
+u0527,event planner,no,0.00,7,no
+u0528,hobby crafter,no,0.00,2,no
+u0529,small food producer,no,0.00,3,no
+u0530,hobby crafter,no,0.00,2,no
+u0531,hobby crafter,no,0.00,3,no
+u0532,,no,0.00,9,no
+u0533,hobby crafter,no,0.00,2,yes
+u0534,hobby crafter,no,0.00,1,no
+u0535,small food producer,yes,38.06,4,yes
+u0536,small food producer,no,0.00,1,no
+u0537,hobby crafter,no,0.00,10,yes
+u0538,hobby crafter,no,0.00,4,no
+u0539,hobby crafter,no,0.00,2,no
+u0540,hobby crafter,no,0.00,10,no
+u0541,hobby crafter,no,0.00,7,no
+u0542,teacher,no,0.00,25,no
+u0543,hobby crafter,no,0.00,3,no
+u0544,event planner,no,0.00,7,no
+u0545,,no,0.00,0,no
+u0546,teacher,no,0.00,3,no
+u0547,hobby crafter,no,0.00,7,no
+u0548,small food producer,no,0.00,3,yes
+u0549,hobby crafter,no,0.00,7,no
+u0550,teacher,no,0.00,10,yes
+u0551,hobby crafter,no,0.00,8,yes
+u0552,hobby crafter,no,0.00,2,no
+u0553,teacher,no,0.00,4,yes
+u0554,teacher,no,0.00,3,no
+u0555,hobby crafter,no,0.00,1,no
+u0556,hobby crafter,no,0.00,4,yes
+u0557,,no,0.00,5,yes
+u0558,teacher,no,0.00,3,no
+u0559,teacher,no,0.00,6,no
+u0560,hobby crafter,no,0.00,4,yes
+u0561,small food producer,yes,101.93,25,yes
+u0562,teacher,no,0.00,4,no
+u0563,,no,0.00,1,yes
+u0564,small food producer,yes,91.46,23,yes
+u0565,small food producer,yes,34.48,40,yes
+u0566,student,no,0.00,2,no
+u0567,market researcher,no,0.00,7,no
+u0568,hobby crafter,no,0.00,9,no
+u0569,teacher,no,0.00,11,no
+u0570,teacher,no,0.00,3,yes
+u0571,hobby crafter,no,0.00,3,no
+u0572,hobby crafter,no,0.00,2,no
+u0573,small food producer,yes,15.08,24,no
+u0574,student,no,0.00,3,no
+u0575,hobby crafter,no,0.00,30,yes
+u0576,hobby crafter,no,0.00,6,no
+u0577,student,no,0.00,13,no
+u0578,student,no,0.00,3,no
+u0579,hobby crafter,no,0.00,5,no
+u0580,hobby crafter,no,0.00,5,no
+u0581,event planner,no,0.00,2,no
+u0582,hobby crafter,no,0.00,11,no
+u0583,teacher,no,0.00,1,no
+u0584,teacher,no,0.00,2,no
+u0585,small food producer,yes,48.47,5,yes
+u0586,event planner,no,0.00,5,no
+u0587,teacher,no,0.00,7,no
+u0588,teacher,no,0.00,2,yes
+u0589,event planner,no,0.00,5,no
+u0590,event planner,no,0.00,8,no
+u0591,event planner,no,0.00,3,yes
+u0592,teacher,no,0.00,5,yes
+u0593,hobby crafter,no,0.00,3,no
+u0594,hobby crafter,no,0.00,5,no
+u0595,student,no,0.00,8,no
+u0596,event planner,no,0.00,4,yes
+u0597,event planner,no,0.00,4,no
+u0598,teacher,no,0.00,3,yes
+u0599,,no,0.00,10,no
+u0600,hobby crafter,no,0.00,3,no
+u0601,market researcher,no,0.00,9,no
+u0602,teacher,no,0.00,6,no
+u0603,teacher,no,0.00,8,no
+u0604,hobby crafter,no,0.00,1,no
+u0605,small food producer,yes,29.58,9,yes
+u0606,teacher,no,0.00,3,yes
+u0607,,no,0.00,9,no
+u0608,student,no,0.00,11,no
+u0609,teacher,no,0.00,11,yes
+u0610,teacher,no,0.00,7,no
+u0611,teacher,no,0.00,8,no
+u0612,teacher,no,0.00,2,no
+u0613,student,no,0.00,36,no
+u0614,hobby crafter,no,0.00,12,no
+u0615,small food producer,no,0.00,1,no
+u0616,small food producer,yes,36.42,51,yes
+u0617,teacher,no,0.00,1,yes
+u0618,hobby crafter,no,0.00,4,yes
+u0619,hobby crafter,no,0.00,2,no
+u0620,hobby crafter,no,0.00,2,yes
+u0621,event planner,no,0.00,5,no
+u0622,student,no,0.00,22,no
+u0623,teacher,no,0.00,3,no
+u0624,student,no,0.00,15,yes
+u0625,hobby crafter,no,0.00,4,no
+u0626,small food producer,no,0.00,14,no
+u0627,hobby crafter,no,0.00,21,yes
+u0628,teacher,no,0.00,1,no
+u0629,hobby crafter,no,0.00,4,yes
+u0630,hobby crafter,no,0.00,8,no
+u0631,teacher,no,0.00,7,no
+u0632,hobby crafter,no,0.00,14,yes
+u0633,teacher,no,0.00,2,no
+u0634,hobby crafter,no,0.00,11,no
+u0635,hobby crafter,no,0.00,3,no
+u0636,teacher,no,0.00,2,no
+u0637,teacher,no,0.00,22,yes
+u0638,hobby crafter,no,0.00,2,no
+u0639,teacher,no,0.00,2,no
+u0640,hobby crafter,no,0.00,2,no
+u0641,teacher,no,0.00,2,no
+u0642,,no,0.00,2,yes
+u0643,small food producer,yes,26.86,12,yes
+u0644,hobby crafter,no,0.00,9,no
+u0645,hobby crafter,no,0.00,2,no
+u0646,student,no,0.00,4,no
+u0647,hobby crafter,yes,4.80,27,no
+u0648,hobby crafter,no,0.00,9,no
+u0649,event planner,no,0.00,3,no
+u0650,student,no,0.00,9,no
+u0651,teacher,no,0.00,4,no
+u0652,,no,0.00,3,yes
+u0653,small food producer,no,0.00,5,no
+u0654,hobby crafter,no,0.00,3,no
+u0655,hobby crafter,no,0.00,3,no
+u0656,teacher,no,0.00,0,no
+u0657,hobby crafter,no,0.00,7,no
+u0658,hobby crafter,no,0.00,3,yes
+u0659,hobby crafter,no,0.00,9,no
+u0660,,no,0.00,5,yes
+u0661,hobby crafter,no,0.00,3,no
+u0662,small food producer,yes,54.42,47,yes
+u0663,hobby crafter,no,0.00,16,yes
+u0664,teacher,no,0.00,4,no
+u0665,hobby crafter,no,0.00,11,yes
+u0666,hobby crafter,no,0.00,1,no
+u0667,hobby crafter,no,0.00,2,no
+u0668,hobby crafter,no,0.00,2,no
+u0669,small food producer,yes,108.14,10,yes
+u0670,hobby crafter,no,0.00,2,yes
+u0671,student,no,0.00,4,yes
+u0672,teacher,no,0.00,2,no
+u0673,event planner,no,0.00,8,no
+u0674,hobby crafter,no,0.00,11,no
+u0675,small food producer,no,0.00,3,yes
+u0676,hobby crafter,no,0.00,2,no
+u0677,teacher,no,0.00,0,no
+u0678,small food producer,yes,83.87,30,yes
+u0679,hobby crafter,no,0.00,3,no
+u0680,hobby crafter,no,0.00,4,no
+u0681,student,no,0.00,3,no
+u0682,event planner,no,0.00,7,no
+u0683,teacher,no,0.00,10,yes
+u0684,student,no,0.00,2,no
+u0685,,no,0.00,10,yes
+u0686,hobby crafter,no,0.00,9,no
+u0687,hobby crafter,no,0.00,3,no
+u0688,small food producer,no,0.00,2,no
+u0689,event planner,no,0.00,5,no
+u0690,small food producer,no,0.00,6,no
+u0691,event planner,no,0.00,2,yes
+u0692,hobby crafter,no,0.00,4,yes
+u0693,hobby crafter,no,0.00,10,no
+u0694,,no,0.00,6,no
+u0695,event planner,no,0.00,6,no
+u0696,small food producer,yes,76.68,17,yes
+u0697,teacher,no,0.00,2,no
+u0698,hobby crafter,no,0.00,2,no
+u0699,teacher,no,0.00,4,no
+u0700,small food producer,no,0.00,2,no
+u0701,event planner,no,0.00,2,no
+u0702,hobby crafter,no,0.00,5,no
+u0703,student,no,0.00,6,no
+u0704,event planner,no,0.00,3,no
+u0705,event planner,no,0.00,18,yes
+u0706,hobby crafter,no,0.00,2,no
+u0707,teacher,no,0.00,4,no
+u0708,market researcher,no,0.00,2,yes
+u0709,hobby crafter,yes,10.98,20,no
+u0710,small food producer,no,0.00,5,yes
+u0711,small food producer,no,0.00,4,yes
+u0712,student,no,0.00,3,no
+u0713,,no,0.00,2,yes
+u0714,teacher,yes,4.78,27,no
+u0715,event planner,yes,24.02,8,no
+u0716,hobby crafter,no,0.00,2,no
+u0717,student,no,0.00,4,no
+u0718,hobby crafter,no,0.00,6,no
+u0719,hobby crafter,no,0.00,4,no
+u0720,teacher,no,0.00,3,no
+u0721,small food producer,no,0.00,5,no
+u0722,small food producer,no,0.00,2,no
+u0723,hobby crafter,no,0.00,7,yes
+u0724,teacher,no,0.00,2,yes
+u0725,hobby crafter,no,0.00,4,no
+u0726,teacher,no,0.00,4,no
+u0727,event planner,no,0.00,3,no
+u0728,hobby crafter,no,0.00,3,no
+u0729,event planner,no,0.00,8,no
+u0730,,no,0.00,1,no
+u0731,small food producer,no,0.00,4,no
+u0732,event planner,no,0.00,6,no
+u0733,,no,0.00,2,no
+u0734,student,no,0.00,2,yes
+u0735,hobby crafter,no,0.00,2,no
+u0736,event planner,no,0.00,3,yes
+u0737,hobby crafter,no,0.00,5,no
+u0738,student,no,0.00,18,yes
+u0739,hobby crafter,no,0.00,3,no
+u0740,teacher,no,0.00,5,no
+u0741,teacher,no,0.00,20,no
+u0742,teacher,no,0.00,4,no
+u0743,small food producer,no,0.00,7,no
+u0744,event planner,no,0.00,4,yes
+u0745,hobby crafter,no,0.00,14,no
+u0746,event planner,no,0.00,11,yes
+u0747,hobby crafter,no,0.00,4,no
+u0748,hobby crafter,no,0.00,1,no
+u0749,small food producer,yes,33.40,21,yes
+u0750,student,no,0.00,1,yes
+u0751,student,no,0.00,2,no
+u0752,teacher,no,0.00,1,no
+u0753,student,no,0.00,22,no
+u0754,teacher,no,0.00,2,no
+u0755,teacher,no,0.00,7,no
+u0756,teacher,no,0.00,4,no
+u0757,teacher,no,0.00,5,yes
+u0758,hobby crafter,no,0.00,1,no
+u0759,market researcher,no,0.00,6,no
+u0760,hobby crafter,no,0.00,4,yes
+u0761,hobby crafter,no,0.00,2,no
+u0762,hobby crafter,no,0.00,3,no
+u0763,student,no,0.00,2,yes
+u0764,small food producer,no,0.00,7,yes
+u0765,student,no,0.00,5,no
+u0766,hobby crafter,no,0.00,4,no
+u0767,event planner,no,0.00,2,no
+u0768,hobby crafter,no,0.00,1,yes
+u0769,hobby crafter,no,0.00,5,no
+u0770,teacher,no,0.00,10,yes
+u0771,event planner,no,0.00,4,no
+u0772,,no,0.00,2,no
+u0773,hobby crafter,no,0.00,5,no
+u0774,event planner,no,0.00,2,yes
+u0775,event planner,no,0.00,2,no
+u0776,teacher,no,0.00,5,yes
+u0777,,no,0.00,3,no
+u0778,small food producer,no,0.00,6,yes
+u0779,teacher,yes,13.43,63,no
+u0780,small food producer,yes,36.15,6,yes
+u0781,small food producer,yes,88.22,1,yes
+u0782,student,no,0.00,2,yes
+u0783,event planner,no,0.00,4,no
+u0784,teacher,no,0.00,3,yes
+u0785,event planner,no,0.00,2,no
+u0786,teacher,no,0.00,10,no
+u0787,hobby crafter,no,0.00,1,yes
+u0788,small food producer,no,0.00,3,no
+u0789,hobby crafter,no,0.00,5,no
+u0790,event planner,no,0.00,8,no
+u0791,teacher,no,0.00,7,no
+u0792,market researcher,yes,18.51,33,yes
+u0793,small food producer,no,0.00,3,yes
+u0794,hobby crafter,no,0.00,3,yes
+u0795,teacher,no,0.00,7,no
+u0796,teacher,no,0.00,5,no
+u0797,,no,0.00,4,no
+u0798,small food producer,no,0.00,3,yes
+u0799,hobby crafter,no,0.00,7,no
+u0800,hobby crafter,no,0.00,1,no
+u0801,small food producer,no,0.00,6,yes
+u0802,small food producer,no,0.00,3,yes
+u0803,hobby crafter,no,0.00,0,yes
+u0804,teacher,no,0.00,7,yes
+u0805,teacher,no,0.00,4,no
+u0806,teacher,no,0.00,7,yes
+u0807,hobby crafter,no,0.00,6,yes
+u0808,teacher,no,0.00,1,no
+u0809,hobby crafter,no,0.00,4,yes
+u0810,teacher,no,0.00,5,yes
+u0811,hobby crafter,no,0.00,8,no
+u0812,small food producer,yes,20.31,29,yes
+u0813,hobby crafter,no,0.00,2,no
+u0814,student,no,0.00,12,no
+u0815,event planner,no,0.00,5,no
+u0816,teacher,no,0.00,4,no
+u0817,teacher,yes,5.59,9,yes
+u0818,hobby crafter,no,0.00,15,yes
+u0819,small food producer,no,0.00,6,yes
+u0820,small food producer,yes,44.33,12,yes
+u0821,student,no,0.00,1,yes
+u0822,hobby crafter,no,0.00,6,no
+u0823,market researcher,no,0.00,2,no
+u0824,small food producer,no,0.00,1,yes
+u0825,student,no,0.00,11,yes
+u0826,teacher,no,0.00,2,no
+u0827,teacher,no,0.00,5,no
+u0828,teacher,no,0.00,5,no
+u0829,teacher,no,0.00,3,no
+u0830,small food producer,no,0.00,4,no
+u0831,hobby crafter,no,0.00,2,yes
+u0832,hobby crafter,no,0.00,3,no
+u0833,hobby crafter,no,0.00,2,no
+u0834,event planner,no,0.00,2,no
+u0835,event planner,no,0.00,7,no
+u0836,hobby crafter,no,0.00,24,no
+u0837,hobby crafter,no,0.00,6,no
+u0838,hobby crafter,no,0.00,2,yes
+u0839,,no,0.00,3,yes
+u0840,hobby crafter,no,0.00,6,no
+u0841,,no,0.00,12,yes
+u0842,teacher,no,0.00,3,no
+u0843,small food producer,yes,121.02,5,yes
+u0844,hobby crafter,no,0.00,2,no
+u0845,teacher,no,0.00,6,no
+u0846,teacher,no,0.00,12,yes
+u0847,small food producer,no,0.00,7,yes
+u0848,hobby crafter,no,0.00,3,yes
+u0849,small food producer,no,0.00,10,yes
+u0850,hobby crafter,no,0.00,3,no
+u0851,teacher,no,0.00,24,no
+u0852,student,no,0.00,2,no
+u0853,hobby crafter,no,0.00,3,no
+u0854,small food producer,yes,37.28,9,yes
+u0855,hobby crafter,no,0.00,4,no
+u0856,hobby crafter,no,0.00,7,no
+u0857,,no,0.00,2,yes
+u0858,teacher,no,0.00,2,no
+u0859,event planner,no,0.00,4,no
+u0860,hobby crafter,no,0.00,9,no
+u0861,teacher,no,0.00,1,no
+u0862,teacher,yes,4.42,7,yes
+u0863,teacher,no,0.00,15,yes
+u0864,teacher,no,0.00,5,yes
+u0865,teacher,no,0.00,9,no
+u0866,hobby crafter,no,0.00,10,no
+u0867,small food producer,no,0.00,3,yes
+u0868,hobby crafter,no,0.00,5,yes
+u0869,hobby crafter,no,0.00,12,no
+u0870,hobby crafter,yes,9.76,37,no
+u0871,event planner,no,0.00,2,no
+u0872,teacher,no,0.00,2,no
+u0873,small food producer,yes,46.47,6,yes
+u0874,student,no,0.00,10,no
+u0875,hobby crafter,no,0.00,3,yes
+u0876,,no,0.00,4,yes
+u0877,hobby crafter,no,0.00,2,no
+u0878,,no,0.00,2,yes
+u0879,event planner,no,0.00,1,no
+u0880,small food producer,yes,26.12,5,yes
+u0881,teacher,no,0.00,13,yes
+u0882,hobby crafter,no,0.00,3,yes
+u0883,,no,0.00,6,no
+u0884,hobby crafter,no,0.00,17,no
+u0885,event planner,yes,9.68,19,no
+u0886,event planner,yes,23.96,6,no
+u0887,hobby crafter,no,0.00,3,no
+u0888,,no,0.00,1,no
+u0889,hobby crafter,no,0.00,5,no
+u0890,hobby crafter,no,0.00,1,no
+u0891,event planner,no,0.00,12,no
+u0892,small food producer,yes,33.25,10,yes
+u0893,teacher,no,0.00,3,yes
+u0894,teacher,no,0.00,6,yes
+u0895,teacher,no,0.00,5,yes
+u0896,small food producer,yes,28.61,12,yes
+u0897,student,no,0.00,3,no
+u0898,hobby crafter,no,0.00,6,yes
+u0899,event planner,yes,10.12,3,yes
+u0900,teacher,no,0.00,4,no
+u0901,hobby crafter,no,0.00,9,no
+u0902,,no,0.00,4,no
+u0903,small food producer,no,0.00,2,yes
+u0904,,no,0.00,2,yes
+u0905,small food producer,yes,118.28,16,yes
+u0906,event planner,yes,20.33,12,yes
+u0907,hobby crafter,no,0.00,6,yes
+u0908,event planner,no,0.00,1,no
+u0909,small food producer,no,0.00,3,yes
+u0910,small food producer,no,0.00,3,no
+u0911,hobby crafter,no,0.00,2,no
+u0912,hobby crafter,no,0.00,5,no
+u0913,small food producer,no,0.00,8,yes
+u0914,hobby crafter,no,0.00,6,no
+u0915,student,no,0.00,6,yes
+u0916,hobby crafter,no,0.00,8,no
+u0917,,no,0.00,10,no
+u0918,,no,0.00,3,no
+u0919,hobby crafter,no,0.00,3,no
+u0920,teacher,no,0.00,3,no
+u0921,hobby crafter,no,0.00,21,no
+u0922,,no,0.00,1,no
+u0923,hobby crafter,no,0.00,1,yes
+u0924,teacher,no,0.00,2,yes
+u0925,teacher,no,0.00,4,no
+u0926,hobby crafter,no,0.00,4,yes
+u0927,hobby crafter,no,0.00,2,no
+u0928,hobby crafter,no,0.00,3,yes
+u0929,teacher,no,0.00,2,no
+u0930,hobby crafter,no,0.00,6,yes
+u0931,,no,0.00,9,yes
+u0932,event planner,no,0.00,6,no
+u0933,hobby crafter,no,0.00,1,yes
+u0934,event planner,no,0.00,3,no
+u0935,small food producer,no,0.00,10,yes
+u0936,,no,0.00,9,no
+u0937,market researcher,no,0.00,3,no
+u0938,hobby crafter,no,0.00,3,no
+u0939,,no,0.00,4,no
+u0940,hobby crafter,no,0.00,3,yes
+u0941,student,no,0.00,5,no
+u0942,teacher,no,0.00,8,yes
+u0943,event planner,yes,9.13,7,yes
+u0944,teacher,no,0.00,2,no
+u0945,hobby crafter,no,0.00,7,no
+u0946,student,no,0.00,3,yes
+u0947,event planner,yes,6.72,6,no
+u0948,teacher,no,0.00,1,yes
+u0949,teacher,no,0.00,2,no
+u0950,hobby crafter,no,0.00,50,no
+u0951,small food producer,yes,36.54,28,yes
+u0952,hobby crafter,no,0.00,7,no
+u0953,,no,0.00,10,no
+u0954,event planner,no,0.00,3,yes
+u0955,hobby crafter,no,0.00,3,yes
+u0956,student,no,0.00,2,yes
+u0957,small food producer,no,0.00,4,yes
+u0958,hobby crafter,no,0.00,8,no
+u0959,teacher,no,0.00,17,no
+u0960,,no,0.00,6,no
+u0961,small food producer,yes,55.02,6,yes
+u0962,student,no,0.00,2,no
+u0963,student,no,0.00,3,no
+u0964,hobby crafter,no,0.00,2,no
+u0965,small food producer,yes,22.80,31,yes
+u0966,event planner,no,0.00,9,no
+u0967,hobby crafter,no,0.00,6,no
+u0968,event planner,no,0.00,4,no
+u0969,hobby crafter,no,0.00,4,no
+u0970,hobby crafter,no,0.00,3,yes
+u0971,market researcher,no,0.00,8,no
+u0972,hobby crafter,no,0.00,4,no
+u0973,,no,0.00,2,no
+u0974,teacher,no,0.00,1,yes
+u0975,student,no,0.00,1,no
+u0976,,no,0.00,1,no
+u0977,hobby crafter,no,0.00,6,yes
+u0978,,no,0.00,4,no
+u0979,small food producer,yes,56.56,22,yes
+u0980,teacher,no,0.00,4,no
+u0981,teacher,no,0.00,2,no
+u0982,hobby crafter,no,0.00,8,no
+u0983,teacher,no,0.00,2,no
+u0984,teacher,no,0.00,8,yes
+u0985,,no,0.00,5,no
+u0986,hobby crafter,no,0.00,7,yes
+u0987,,no,0.00,2,no
+u0988,event planner,no,0.00,3,no
+u0989,,no,0.00,6,no
+u0990,small food producer,no,0.00,4,yes
+u0991,,no,0.00,2,yes
+u0992,event planner,no,0.00,0,yes
+u0993,,no,0.00,11,no
+u0994,small food producer,no,0.00,3,yes
+u0995,hobby crafter,no,0.00,7,yes
+u0996,small food producer,yes,216.37,18,no
+u0997,hobby crafter,no,0.00,8,no
+u0998,teacher,no,0.00,13,no
+u0999,teacher,no,0.00,9,no
+u1000,,no,0.00,4,yes
+u1001,,no,0.00,2,no
+u1002,hobby crafter,no,0.00,3,no
+u1003,event planner,yes,25.19,27,no
+u1004,small food producer,no,0.00,3,yes
+u1005,hobby crafter,no,0.00,6,yes
+u1006,small food producer,yes,41.59,2,yes
+u1007,teacher,no,0.00,7,yes
+u1008,hobby crafter,no,0.00,16,yes
+u1009,student,no,0.00,3,yes
+u1010,teacher,yes,9.55,9,no
+u1011,teacher,no,0.00,1,yes
+u1012,hobby crafter,no,0.00,9,no
+u1013,teacher,no,0.00,12,no
+u1014,hobby crafter,no,0.00,3,no
+u1015,student,no,0.00,1,no
+u1016,hobby crafter,no,0.00,5,yes
+u1017,student,no,0.00,2,no
+u1018,teacher,no,0.00,2,no
+u1019,hobby crafter,no,0.00,9,yes
+u1020,event planner,no,0.00,3,yes
+u1021,market researcher,no,0.00,1,no
+u1022,hobby crafter,no,0.00,4,yes
+u1023,teacher,no,0.00,3,no
+u1024,,no,0.00,2,no
+u1025,teacher,no,0.00,4,no
+u1026,,no,0.00,6,no
+u1027,teacher,no,0.00,2,yes
+u1028,hobby crafter,no,0.00,16,yes
+u1029,teacher,no,0.00,2,no
+u1030,teacher,no,0.00,7,no
+u1031,teacher,yes,11.85,45,yes
+u1032,hobby crafter,no,0.00,4,no
+u1033,hobby crafter,no,0.00,4,no
+u1034,event planner,no,0.00,8,no
+u1035,teacher,no,0.00,4,yes
+u1036,market researcher,no,0.00,15,yes
+u1037,teacher,no,0.00,3,yes
+u1038,hobby crafter,no,0.00,4,no
+u1039,hobby crafter,no,0.00,3,yes
+u1040,,no,0.00,2,yes
+u1041,hobby crafter,no,0.00,1,yes
+u1042,hobby crafter,no,0.00,2,no
+u1043,teacher,no,0.00,1,no
+u1044,student,no,0.00,4,no
+u1045,hobby crafter,no,0.00,3,no
+u1046,teacher,no,0.00,3,no
+u1047,hobby crafter,yes,5.25,8,no
+u1048,event planner,yes,7.38,38,no
+u1049,hobby crafter,no,0.00,8,yes
+u1050,hobby crafter,no,0.00,8,no
+u1051,teacher,no,0.00,5,no
+u1052,hobby crafter,no,0.00,2,no
+u1053,hobby crafter,no,0.00,2,no
+u1054,event planner,no,0.00,7,no
+u1055,hobby crafter,yes,2.20,6,no
+u1056,hobby crafter,no,0.00,16,no
+u1057,,no,0.00,2,no
+u1058,teacher,no,0.00,1,no
+u1059,hobby crafter,no,0.00,3,no
+u1060,hobby crafter,no,0.00,1,yes
+u1061,hobby crafter,no,0.00,2,yes
+u1062,hobby crafter,no,0.00,6,no
+u1063,teacher,no,0.00,2,no
+u1064,hobby crafter,no,0.00,4,no
+u1065,hobby crafter,no,0.00,3,no
+u1066,teacher,yes,19.66,12,no
+u1067,small food producer,no,0.00,2,yes
+u1068,hobby crafter,no,0.00,7,no
+u1069,hobby crafter,no,0.00,6,no
+u1070,market researcher,no,0.00,9,no
+u1071,,no,0.00,2,yes
+u1072,student,no,0.00,1,no
+u1073,hobby crafter,no,0.00,7,no
+u1074,student,no,0.00,3,no
+u1075,hobby crafter,no,0.00,3,no
+u1076,hobby crafter,no,0.00,8,no
+u1077,event planner,no,0.00,3,no
+u1078,teacher,no,0.00,6,no
+u1079,hobby crafter,no,0.00,13,yes
+u1080,small food producer,no,0.00,5,no
+u1081,teacher,no,0.00,6,no
+u1082,hobby crafter,no,0.00,10,no
+u1083,small food producer,no,0.00,5,no
+u1084,hobby crafter,no,0.00,6,no
+u1085,hobby crafter,no,0.00,2,no
+u1086,small food producer,no,0.00,5,no
+u1087,hobby crafter,no,0.00,4,yes
+u1088,teacher,no,0.00,9,no
+u1089,hobby crafter,no,0.00,1,no
+u1090,teacher,no,0.00,3,no
+u1091,hobby crafter,no,0.00,2,yes
+u1092,hobby crafter,no,0.00,4,no
+u1093,teacher,no,0.00,8,no
+u1094,hobby crafter,no,0.00,15,no
+u1095,teacher,no,0.00,5,no
+u1096,hobby crafter,no,0.00,8,no
+u1097,hobby crafter,no,0.00,2,no
+u1098,teacher,no,0.00,3,no
+u1099,,no,0.00,4,no
+u1100,small food producer,no,0.00,3,yes
+u1101,small food producer,yes,81.67,14,yes
+u1102,hobby crafter,no,0.00,2,no
+u1103,hobby crafter,no,0.00,3,yes
+u1104,teacher,no,0.00,3,yes
+u1105,hobby crafter,no,0.00,4,yes
+u1106,hobby crafter,no,0.00,10,no
+u1107,hobby crafter,no,0.00,3,yes
+u1108,student,no,0.00,7,no
+u1109,hobby crafter,no,0.00,3,no
+u1110,event planner,no,0.00,2,no
+u1111,teacher,no,0.00,7,yes
+u1112,hobby crafter,no,0.00,4,yes
+u1113,student,no,0.00,2,no
+u1114,hobby crafter,no,0.00,3,no
+u1115,student,no,0.00,15,no
+u1116,hobby crafter,no,0.00,10,no
+u1117,student,no,0.00,1,no
+u1118,teacher,no,0.00,6,no
+u1119,event planner,no,0.00,5,yes
+u1120,event planner,yes,5.88,16,yes
+u1121,hobby crafter,no,0.00,1,yes
+u1122,hobby crafter,no,0.00,4,yes
+u1123,small food producer,no,0.00,10,no
+u1124,hobby crafter,no,0.00,10,no
+u1125,,no,0.00,1,no
+u1126,small food producer,no,0.00,4,no
+u1127,hobby crafter,no,0.00,3,no
+u1128,small food producer,yes,114.43,18,yes
+u1129,small food producer,yes,11.46,18,yes
+u1130,event planner,no,0.00,5,no
+u1131,hobby crafter,no,0.00,8,no
+u1132,student,no,0.00,3,no
+u1133,teacher,no,0.00,12,no
+u1134,teacher,no,0.00,3,no
+u1135,teacher,no,0.00,3,no
+u1136,hobby crafter,no,0.00,8,yes
+u1137,event planner,no,0.00,6,yes
+u1138,teacher,no,0.00,10,no
+u1139,hobby crafter,no,0.00,4,yes
+u1140,hobby crafter,no,0.00,6,yes
+u1141,hobby crafter,no,0.00,4,yes
+u1142,teacher,no,0.00,1,no
+u1143,hobby crafter,no,0.00,1,yes
+u1144,small food producer,no,0.00,8,no
+u1145,teacher,no,0.00,4,no
+u1146,hobby crafter,no,0.00,3,no
+u1147,teacher,no,0.00,6,no
+u1148,event planner,no,0.00,3,yes
+u1149,hobby crafter,no,0.00,5,no
+u1150,hobby crafter,no,0.00,2,no
+u1151,event planner,no,0.00,6,no
+u1152,hobby crafter,no,0.00,10,no
+u1153,teacher,no,0.00,5,no
+u1154,teacher,no,0.00,3,yes
+u1155,event planner,no,0.00,4,yes
+u1156,hobby crafter,no,0.00,5,no
+u1157,hobby crafter,no,0.00,3,no
+u1158,teacher,no,0.00,5,no
+u1159,small food producer,no,0.00,8,no
+u1160,,no,0.00,3,yes
+u1161,teacher,no,0.00,4,no
+u1162,hobby crafter,no,0.00,4,no
+u1163,small food producer,no,0.00,2,yes
+u1164,hobby crafter,no,0.00,1,yes
+u1165,teacher,no,0.00,5,no
+u1166,teacher,no,0.00,3,no
+u1167,hobby crafter,no,0.00,13,no
+u1168,teacher,no,0.00,15,yes
+u1169,teacher,no,0.00,1,yes
+u1170,small food producer,yes,52.59,17,yes
+u1171,hobby crafter,no,0.00,3,yes
+u1172,event planner,no,0.00,2,no
+u1173,small food producer,yes,58.61,14,yes
+u1174,teacher,no,0.00,3,no
+u1175,small food producer,no,0.00,3,yes
+u1176,hobby crafter,no,0.00,5,yes
+u1177,student,no,0.00,1,no
+u1178,hobby crafter,no,0.00,6,no
+u1179,small food producer,no,0.00,9,no
+u1180,,no,0.00,4,no
+u1181,hobby crafter,no,0.00,10,no
+u1182,small food producer,yes,104.96,14,yes
+u1183,event planner,no,0.00,2,yes
+u1184,,no,0.00,8,yes
+u1185,hobby crafter,no,0.00,3,no
+u1186,student,no,0.00,2,no
+u1187,teacher,no,0.00,1,no
+u1188,hobby crafter,no,0.00,1,yes
+u1189,hobby crafter,no,0.00,8,no
+u1190,student,no,0.00,4,no
+u1191,student,no,0.00,6,no
+u1192,hobby crafter,no,0.00,8,yes
+u1193,market researcher,no,0.00,4,yes
+u1194,hobby crafter,no,0.00,8,no
+u1195,hobby crafter,no,0.00,2,yes
+u1196,hobby crafter,no,0.00,2,yes
+u1197,event planner,no,0.00,4,yes
+u1198,teacher,no,0.00,8,yes
+u1199,hobby crafter,no,0.00,3,no
+u1200,small food producer,yes,87.61,10,yes
+u1201,student,no,0.00,1,no
+u1202,,no,0.00,5,no
+u1203,small food producer,no,0.00,4,no
+u1204,hobby crafter,no,0.00,2,no
+u1205,hobby crafter,no,0.00,2,no
+u1206,teacher,no,0.00,5,yes
+u1207,small food producer,no,0.00,2,yes
+u1208,hobby crafter,yes,28.90,5,no
+u1209,hobby crafter,no,0.00,2,no
+u1210,event planner,no,0.00,10,yes
+u1211,hobby crafter,no,0.00,2,no
+u1212,small food producer,no,0.00,0,yes
+u1213,,no,0.00,33,no
+u1214,teacher,no,0.00,21,yes
+u1215,hobby crafter,no,0.00,3,no
+u1216,teacher,no,0.00,4,yes
+u1217,hobby crafter,no,0.00,3,yes
+u1218,hobby crafter,no,0.00,6,no
+u1219,small food producer,yes,35.88,10,yes
+u1220,student,no,0.00,2,no
+u1221,small food producer,no,0.00,1,no
+u1222,market researcher,no,0.00,7,no
+u1223,teacher,yes,16.22,29,yes
+u1224,hobby crafter,no,0.00,3,no
+u1225,event planner,no,0.00,10,no
+u1226,teacher,yes,6.69,18,no
+u1227,hobby crafter,yes,9.40,11,yes
+u1228,event planner,no,0.00,9,yes
+u1229,small food producer,no,0.00,3,no
+u1230,teacher,no,0.00,3,no
+u1231,hobby crafter,no,0.00,2,no
+u1232,hobby crafter,no,0.00,5,yes
+u1233,small food producer,yes,79.33,8,yes
+u1234,teacher,no,0.00,11,no
+u1235,student,no,0.00,1,no
+u1236,,no,0.00,2,no
+u1237,,no,0.00,6,no
+u1238,event planner,no,0.00,4,no
+u1239,hobby crafter,no,0.00,4,yes
+u1240,small food producer,no,0.00,10,no
+u1241,teacher,no,0.00,6,no
+u1242,hobby crafter,no,0.00,9,no
+u1243,hobby crafter,no,0.00,11,no
+u1244,small food producer,no,0.00,12,yes
+u1245,hobby crafter,no,0.00,2,no
+u1246,small food producer,yes,69.46,27,yes
+u1247,,no,0.00,4,yes
+u1248,hobby crafter,no,0.00,9,no
+u1249,hobby crafter,no,0.00,2,no
+u1250,small food producer,no,0.00,4,yes
+u1251,teacher,no,0.00,1,no
+u1252,small food producer,no,0.00,1,yes
+u1253,teacher,no,0.00,4,no
+u1254,event planner,no,0.00,3,no
+u1255,small food producer,no,0.00,11,no
+u1256,student,no,0.00,1,yes
+u1257,,no,0.00,14,no
+u1258,small food producer,no,0.00,1,no
+u1259,,no,0.00,7,no
+u1260,small food producer,yes,84.95,19,no
+u1261,student,no,0.00,6,no
+u1262,hobby crafter,no,0.00,8,no
+u1263,hobby crafter,no,0.00,4,no
+u1264,teacher,no,0.00,4,yes
+u1265,hobby crafter,no,0.00,4,yes
+u1266,teacher,no,0.00,4,yes
+u1267,teacher,no,0.00,14,no
+u1268,teacher,no,0.00,1,yes
+u1269,teacher,no,0.00,4,no
+u1270,student,no,0.00,16,no
+u1271,hobby crafter,no,0.00,12,no
+u1272,student,no,0.00,3,no
+u1273,hobby crafter,no,0.00,5,no
+u1274,hobby crafter,no,0.00,3,no
+u1275,,no,0.00,3,no
+u1276,teacher,no,0.00,12,yes
+u1277,hobby crafter,no,0.00,9,no
+u1278,hobby crafter,no,0.00,2,no
+u1279,hobby crafter,no,0.00,5,no
+u1280,hobby crafter,no,0.00,2,no
+u1281,student,yes,7.25,10,no
+u1282,event planner,no,0.00,4,no
+u1283,teacher,no,0.00,2,no
+u1284,event planner,no,0.00,4,no
+u1285,hobby crafter,no,0.00,3,no
+u1286,event planner,no,0.00,5,no
+u1287,small food producer,no,0.00,1,yes
+u1288,hobby crafter,no,0.00,7,yes
+u1289,event planner,no,0.00,2,no
+u1290,hobby crafter,no,0.00,2,no
+u1291,hobby crafter,no,0.00,11,no
+u1292,hobby crafter,no,0.00,25,yes
+u1293,hobby crafter,no,0.00,4,yes
+u1294,hobby crafter,no,0.00,1,no
+u1295,student,no,0.00,8,no
+u1296,student,no,0.00,4,no
+u1297,hobby crafter,no,0.00,0,no
+u1298,hobby crafter,no,0.00,5,no
+u1299,hobby crafter,no,0.00,3,no
+u1300,hobby crafter,no,0.00,3,no
+u1301,hobby crafter,no,0.00,7,no
+u1302,,no,0.00,4,yes
+u1303,hobby crafter,no,0.00,7,no
+u1304,event planner,no,0.00,3,yes
+u1305,hobby crafter,no,0.00,4,no
+u1306,hobby crafter,no,0.00,5,no
+u1307,teacher,no,0.00,7,yes
+u1308,hobby crafter,no,0.00,1,yes
+u1309,hobby crafter,no,0.00,14,yes
+u1310,hobby crafter,no,0.00,6,yes
+u1311,teacher,no,0.00,4,yes
+u1312,student,no,0.00,2,no
+u1313,hobby crafter,no,0.00,2,yes
+u1314,teacher,yes,9.26,19,no
+u1315,,no,0.00,3,no
+u1316,hobby crafter,no,0.00,9,yes
+u1317,event planner,yes,21.00,43,yes
+u1318,hobby crafter,no,0.00,6,no
+u1319,small food producer,no,0.00,10,yes
+u1320,hobby crafter,no,0.00,4,yes
+u1321,hobby crafter,no,0.00,3,yes
+u1322,,no,0.00,6,yes
+u1323,student,no,0.00,2,no
+u1324,hobby crafter,no,0.00,8,no
+u1325,teacher,no,0.00,5,no
+u1326,student,no,0.00,17,no
+u1327,student,no,0.00,7,yes
+u1328,hobby crafter,no,0.00,3,no
+u1329,,no,0.00,4,no
+u1330,teacher,yes,11.48,14,no
+u1331,teacher,yes,10.48,12,yes
+u1332,small food producer,no,0.00,5,no
+u1333,hobby crafter,no,0.00,11,yes
+u1334,small food producer,yes,45.42,68,yes
+u1335,teacher,no,0.00,16,yes
+u1336,small food producer,yes,51.46,5,yes
+u1337,small food producer,yes,54.58,12,yes
+u1338,small food producer,no,0.00,2,no
+u1339,small food producer,yes,37.98,16,no
+u1340,small food producer,no,0.00,10,no
+u1341,hobby crafter,no,0.00,4,no
+u1342,hobby crafter,no,0.00,2,no
+u1343,hobby crafter,no,0.00,2,no
+u1344,hobby crafter,no,0.00,4,no
+u1345,hobby crafter,no,0.00,5,no
+u1346,small food producer,yes,44.54,8,yes
+u1347,,no,0.00,6,yes
+u1348,teacher,no,0.00,3,yes
+u1349,hobby crafter,no,0.00,4,yes
+u1350,hobby crafter,no,0.00,3,no
+u1351,event planner,no,0.00,1,no
+u1352,hobby crafter,no,0.00,1,no
+u1353,,no,0.00,5,yes
+u1354,,no,0.00,4,yes
+u1355,,no,0.00,5,no
+u1356,event planner,no,0.00,3,no
+u1357,hobby crafter,no,0.00,8,yes
+u1358,teacher,no,0.00,7,yes
+u1359,hobby crafter,no,0.00,11,no
+u1360,small food producer,no,0.00,8,yes
+u1361,hobby crafter,no,0.00,2,yes
+u1362,small food producer,no,0.00,6,no
+u1363,teacher,no,0.00,8,no
+u1364,market researcher,no,0.00,6,no
+u1365,,no,0.00,39,no
+u1366,hobby crafter,no,0.00,7,no
+u1367,hobby crafter,no,0.00,0,no
+u1368,hobby crafter,no,0.00,1,yes
+u1369,event planner,no,0.00,5,no
+u1370,event planner,no,0.00,2,no
+u1371,student,no,0.00,5,no
+u1372,event planner,no,0.00,2,no
+u1373,hobby crafter,no,0.00,8,no
+u1374,hobby crafter,no,0.00,1,no
+u1375,teacher,no,0.00,2,no
+u1376,event planner,no,0.00,5,yes
+u1377,,no,0.00,6,no
+u1378,hobby crafter,no,0.00,5,no
+u1379,hobby crafter,no,0.00,4,yes
+u1380,hobby crafter,no,0.00,6,yes
+u1381,event planner,no,0.00,3,no
+u1382,hobby crafter,yes,12.01,7,no
+u1383,student,no,0.00,1,no
+u1384,,no,0.00,3,no
+u1385,student,no,0.00,4,no
+u1386,teacher,no,0.00,5,no
+u1387,hobby crafter,no,0.00,3,no
+u1388,hobby crafter,no,0.00,3,no
+u1389,student,no,0.00,2,yes
+u1390,hobby crafter,no,0.00,2,no
+u1391,event planner,no,0.00,20,no
+u1392,,no,0.00,12,no
+u1393,hobby crafter,no,0.00,4,no
+u1394,small food producer,yes,18.28,39,yes
+u1395,event planner,no,0.00,6,no
+u1396,hobby crafter,no,0.00,4,no
+u1397,event planner,no,0.00,3,no
+u1398,hobby crafter,no,0.00,11,yes
+u1399,hobby crafter,no,0.00,5,no
+u1400,event planner,no,0.00,6,no
+u1401,hobby crafter,no,0.00,9,no
+u1402,hobby crafter,no,0.00,9,yes
+u1403,hobby crafter,yes,4.82,12,no
+u1404,,no,0.00,4,no
+u1405,event planner,no,0.00,4,yes
+u1406,hobby crafter,no,0.00,3,no
+u1407,event planner,no,0.00,5,no
+u1408,hobby crafter,no,0.00,3,no
+u1409,hobby crafter,no,0.00,8,no
+u1410,small food producer,yes,76.55,6,yes
+u1411,teacher,no,0.00,6,no
+u1412,student,no,0.00,3,no
+u1413,teacher,no,0.00,42,no
+u1414,hobby crafter,no,0.00,2,yes
+u1415,hobby crafter,no,0.00,4,yes
+u1416,,no,0.00,6,no
+u1417,hobby crafter,no,0.00,9,no
+u1418,teacher,no,0.00,1,no
+u1419,student,no,0.00,2,yes
+u1420,small food producer,yes,41.39,23,yes
+u1421,small food producer,yes,56.40,19,yes
+u1422,,no,0.00,11,no
+u1423,student,no,0.00,3,no
+u1424,teacher,no,0.00,2,no
+u1425,small food producer,no,0.00,2,yes
+u1426,event planner,no,0.00,31,yes
+u1427,event planner,no,0.00,2,no
+u1428,teacher,no,0.00,2,no
+u1429,hobby crafter,no,0.00,7,no
+u1430,small food producer,no,0.00,2,yes
+u1431,event planner,no,0.00,2,yes
+u1432,hobby crafter,no,0.00,2,no
+u1433,hobby crafter,no,0.00,3,no
+u1434,event planner,no,0.00,7,yes
+u1435,teacher,no,0.00,4,yes
+u1436,hobby crafter,no,0.00,2,yes
+u1437,hobby crafter,no,0.00,3,no
+u1438,event planner,no,0.00,16,no
+u1439,teacher,no,0.00,6,no
+u1440,hobby crafter,no,0.00,10,no
+u1441,student,yes,10.73,20,yes
+u1442,hobby crafter,yes,3.43,23,yes
+u1443,hobby crafter,no,0.00,6,no
+u1444,hobby crafter,yes,7.68,13,no
+u1445,,no,0.00,4,yes
+u1446,event planner,no,0.00,1,yes
+u1447,,yes,8.87,34,yes
+u1448,hobby crafter,no,0.00,1,no
+u1449,hobby crafter,no,0.00,5,yes
+u1450,small food producer,no,0.00,3,no
+u1451,hobby crafter,no,0.00,8,no
+u1452,teacher,no,0.00,1,yes
+u1453,hobby crafter,no,0.00,4,yes
+u1454,hobby crafter,no,0.00,4,no
+u1455,small food producer,no,0.00,9,yes
+u1456,teacher,no,0.00,2,yes
+u1457,teacher,no,0.00,14,no
+u1458,hobby crafter,no,0.00,19,yes
+u1459,,no,0.00,3,no
+u1460,hobby crafter,no,0.00,4,no
+u1461,student,no,0.00,5,no
+u1462,hobby crafter,no,0.00,14,no
+u1463,hobby crafter,no,0.00,13,no
+u1464,teacher,no,0.00,1,no
+u1465,teacher,no,0.00,4,no
+u1466,event planner,no,0.00,2,no
+u1467,teacher,no,0.00,1,no
+u1468,teacher,no,0.00,2,yes
+u1469,hobby crafter,no,0.00,2,yes
+u1470,event planner,no,0.00,2,no
+u1471,student,no,0.00,1,no
+u1472,small food producer,yes,140.71,3,yes
+u1473,student,no,0.00,2,yes
+u1474,hobby crafter,no,0.00,4,no
+u1475,teacher,no,0.00,1,yes
+u1476,hobby crafter,yes,15.39,20,yes
+u1477,teacher,no,0.00,2,no
+u1478,student,no,0.00,3,no
+u1479,hobby crafter,no,0.00,3,yes
+u1480,hobby crafter,yes,17.30,22,yes
+u1481,teacher,no,0.00,3,no
+u1482,,no,0.00,3,no
+u1483,hobby crafter,no,0.00,5,no
+u1484,event planner,no,0.00,1,yes
+u1485,teacher,yes,6.07,8,yes
+u1486,hobby crafter,no,0.00,11,yes
+u1487,event planner,no,0.00,6,yes
+u1488,,no,0.00,5,no
+u1489,event planner,no,0.00,33,no
+u1490,small food producer,no,0.00,3,yes
+u1491,hobby crafter,no,0.00,3,no
+u1492,event planner,no,0.00,3,no
+u1493,hobby crafter,no,0.00,2,no
+u1494,hobby crafter,no,0.00,7,no
+u1495,hobby crafter,no,0.00,1,yes
+u1496,hobby crafter,no,0.00,5,no
+u1497,small food producer,yes,127.44,22,yes
+u1498,event planner,no,0.00,2,yes
+u1499,teacher,no,0.00,2,no
+u1500,,no,0.00,1,no
+u1501,teacher,no,0.00,8,yes
+u1502,student,no,0.00,5,no
+u1503,student,no,0.00,0,no
+u1504,hobby crafter,no,0.00,10,yes
+u1505,teacher,no,0.00,16,yes
+u1506,hobby crafter,no,0.00,3,no
+u1507,small food producer,no,0.00,3,no
+u1508,small food producer,no,0.00,11,no
+u1509,hobby crafter,no,0.00,2,no
+u1510,teacher,no,0.00,1,no
+u1511,event planner,no,0.00,32,no
+u1512,teacher,no,0.00,5,no
+u1513,student,no,0.00,1,yes
+u1514,small food producer,no,0.00,16,yes
+u1515,hobby crafter,no,0.00,9,no
+u1516,small food producer,no,0.00,3,no
+u1517,student,no,0.00,2,yes
+u1518,small food producer,yes,81.97,6,yes
+u1519,hobby crafter,no,0.00,1,no
+u1520,,no,0.00,2,no
+u1521,teacher,no,0.00,6,no
+u1522,teacher,no,0.00,1,no
+u1523,hobby crafter,no,0.00,10,no
+u1524,small food producer,no,0.00,4,no
+u1525,event planner,no,0.00,6,no
+u1526,hobby crafter,no,0.00,4,no
+u1527,small food producer,yes,53.94,30,yes
+u1528,hobby crafter,no,0.00,7,no
+u1529,hobby crafter,no,0.00,3,yes
+u1530,event planner,yes,16.35,15,yes
+u1531,event planner,no,0.00,2,yes
+u1532,hobby crafter,no,0.00,1,no
+u1533,small food producer,yes,53.79,25,yes
+u1534,event planner,yes,34.42,6,yes
+u1535,teacher,yes,3.63,8,yes
+u1536,small food producer,no,0.00,4,yes
+u1537,hobby crafter,no,0.00,13,no
+u1538,small food producer,no,0.00,8,yes
+u1539,teacher,yes,6.98,64,yes
+u1540,teacher,no,0.00,5,no
+u1541,student,no,0.00,11,yes
+u1542,hobby crafter,no,0.00,1,no
+u1543,hobby crafter,no,0.00,1,no
+u1544,teacher,no,0.00,2,no
+u1545,event planner,no,0.00,2,no
+u1546,hobby crafter,no,0.00,5,no
+u1547,student,no,0.00,6,no
+u1548,hobby crafter,no,0.00,2,yes
+u1549,hobby crafter,no,0.00,3,no
+u1550,hobby crafter,no,0.00,2,no
+u1551,hobby crafter,no,0.00,10,no
+u1552,small food producer,no,0.00,2,yes
+u1553,hobby crafter,no,0.00,3,yes
+u1554,hobby crafter,no,0.00,3,no
+u1555,hobby crafter,no,0.00,1,yes
+u1556,hobby crafter,no,0.00,2,no
+u1557,hobby crafter,no,0.00,12,yes
+u1558,hobby crafter,no,0.00,3,no
+u1559,hobby crafter,no,0.00,4,no
+u1560,small food producer,yes,54.53,9,yes
+u1561,teacher,no,0.00,3,yes
+u1562,hobby crafter,no,0.00,2,no
+u1563,hobby crafter,no,0.00,8,no
+u1564,small food producer,yes,28.62,5,yes
+u1565,teacher,no,0.00,5,yes
+u1566,teacher,no,0.00,5,no
+u1567,event planner,no,0.00,2,no
+u1568,student,no,0.00,4,yes
+u1569,market researcher,no,0.00,7,no
+u1570,student,no,0.00,3,yes
+u1571,,no,0.00,3,no
+u1572,teacher,yes,8.73,7,yes
+u1573,hobby crafter,no,0.00,4,yes
+u1574,small food producer,no,0.00,2,no
+u1575,teacher,no,0.00,6,no
+u1576,hobby crafter,no,0.00,2,yes
+u1577,event planner,no,0.00,2,no
+u1578,small food producer,yes,15.15,23,yes
+u1579,hobby crafter,no,0.00,12,no
+u1580,teacher,no,0.00,10,no
+u1581,hobby crafter,no,0.00,3,no
+u1582,teacher,no,0.00,4,yes
+u1583,hobby crafter,no,0.00,9,no
+u1584,small food producer,no,0.00,2,yes
+u1585,hobby crafter,no,0.00,3,no
+u1586,,no,0.00,2,yes
+u1587,hobby crafter,no,0.00,3,yes
+u1588,,no,0.00,10,no
+u1589,hobby crafter,no,0.00,4,no
+u1590,teacher,no,0.00,2,yes
+u1591,hobby crafter,no,0.00,5,no
+u1592,teacher,no,0.00,9,no
+u1593,hobby crafter,no,0.00,15,no
+u1594,small food producer,no,0.00,6,no
+u1595,hobby crafter,no,0.00,2,no
+u1596,teacher,no,0.00,1,no
+u1597,small food producer,no,0.00,1,yes
+u1598,hobby crafter,no,0.00,4,no
+u1599,event planner,no,0.00,5,no
+u1600,market researcher,no,0.00,15,no
+u1601,hobby crafter,no,0.00,5,yes
+u1602,hobby crafter,no,0.00,2,yes
+u1603,teacher,no,0.00,3,no
+u1604,hobby crafter,no,0.00,3,no
+u1605,event planner,no,0.00,2,no
+u1606,hobby crafter,no,0.00,2,yes
+u1607,teacher,no,0.00,3,no
+u1608,,no,0.00,6,no
+u1609,student,no,0.00,4,yes
+u1610,hobby crafter,no,0.00,1,no
+u1611,teacher,no,0.00,3,no
+u1612,teacher,no,0.00,4,yes
+u1613,hobby crafter,no,0.00,11,no
+u1614,teacher,no,0.00,2,yes
+u1615,teacher,no,0.00,3,yes
+u1616,small food producer,yes,75.99,14,yes
+u1617,teacher,no,0.00,1,no
+u1618,hobby crafter,no,0.00,3,no
+u1619,,no,0.00,8,no
+u1620,hobby crafter,no,0.00,5,yes
+u1621,small food producer,yes,42.97,25,yes
+u1622,small food producer,yes,44.63,15,yes
+u1623,student,no,0.00,1,yes
+u1624,hobby crafter,no,0.00,4,no
+u1625,teacher,no,0.00,3,no
+u1626,hobby crafter,no,0.00,3,no
+u1627,small food producer,yes,40.76,30,yes
+u1628,hobby crafter,no,0.00,2,yes
+u1629,hobby crafter,no,0.00,3,yes
+u1630,,no,0.00,3,yes
+u1631,small food producer,no,0.00,3,yes
+u1632,hobby crafter,no,0.00,2,no
+u1633,,no,0.00,5,no
+u1634,hobby crafter,no,0.00,9,no
+u1635,hobby crafter,no,0.00,6,yes
+u1636,teacher,no,0.00,3,yes
+u1637,hobby crafter,no,0.00,5,no
+u1638,event planner,yes,10.25,15,yes
+u1639,student,no,0.00,7,no
+u1640,hobby crafter,yes,4.37,24,yes

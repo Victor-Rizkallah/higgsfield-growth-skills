@@ -1,0 +1,13 @@
+task,supplier,price,cost,quality,quality_n,share,volume
+small parcel,Northline,6.50,4.90,97.4%,5200,0.85,9000
+small parcel,Pedalpost,6.50,3.60,97.1%,4100,0.15,9000
+small parcel,Vantage Freight,6.50,5.60,97.6%,1900,0,9000
+large parcel,Northline,14.00,11.20,96.2%,2600,0.60,2100
+large parcel,Vantage Freight,14.00,9.40,96.0%,3100,0.40,2100
+large parcel,Pedalpost,14.00,8.10,88.5%,640,0,2100
+next day,Northline,11.00,8.30,95.8%,2200,1,1600
+next day,Swiftlane,11.00,6.20,96.4%,110,0,1600
+oversize,Vantage Freight,39.00,29.50,93.1%,870,1,300
+oversize,Northline,39.00,24.00,86.4%,420,0,300
+cross-border,Swiftlane,19.00,13.10,94.0%,1500,1,900
+cross-border,Northline,19.00,15.80,94.6%,1250,0,900
